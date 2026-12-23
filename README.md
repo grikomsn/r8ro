@@ -5,7 +5,7 @@
 [![Secret scan](https://github.com/grikomsn/r8ro/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/grikomsn/r8ro/actions/workflows/secret-scan.yml)
 
 Realtime retrospective boards and planning poker built with Next.js and
-Supabase. The deployed app is [r8ro.app](https://r8ro.app).
+Supabase. The deployed app is [r8ro.vercel.app](https://r8ro.vercel.app).
 
 ![Retro board with cards](docs/images/board-with-content.png)
 

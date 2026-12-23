@@ -2,7 +2,7 @@
   "name": "r8ro",
   "version": "0.0.0",
   "description": "Realtime collaborative retrospective boards with anonymous-first auth and scrum poker",
-  "homepage": "https://r8ro.app",
+  "homepage": "https://r8ro.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/grikomsn/r8ro.git"

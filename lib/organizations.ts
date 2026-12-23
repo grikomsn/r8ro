@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import { createClient } from "@/lib/supabase/client";
 import type {
   Organization,
@@ -162,6 +163,6 @@ export async function acceptInvite(code: string): Promise<string> {
 
 export function inviteUrl(code: string) {
   const origin =
-    typeof window === "undefined" ? "https://r8ro.app" : window.location.origin;
+    typeof window === "undefined" ? SITE_URL : window.location.origin;
   return `${origin}/orgs/join/${code}`;
 }

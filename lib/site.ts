@@ -2,7 +2,7 @@
 // images. Copy that is shown on the page lives with the page.
 
 /** Production origin. Canonical URLs and the sitemap always point here. */
-export const SITE_URL = "https://r8ro.app";
+export const SITE_URL = "https://r8ro.vercel.app";
 
 export const SITE_NAME = "r8ro";
 

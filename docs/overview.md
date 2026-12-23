@@ -41,7 +41,7 @@ r8ro has two session experiences, plus account and organization pages:
   `app/sitemap.ts` list them; every session, account and organization page
   sends `noindex`. Preview deployments disallow everything.
 - Site name, production URL and landing copy live in `lib/site.ts`. Canonical
-  URLs always point at `https://r8ro.app`; `metadataBase` is the running
+  URLs always point at `https://r8ro.vercel.app`; `metadataBase` is the running
   deployment so that previews link to their own images.
 - The landing pages render in full on the server; only the create and join
   actions wait for the anonymous session.

@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import type React from "react";
+import { SITE_URL } from "@/lib/site";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_CONTENT_TYPE = "image/png";
@@ -151,7 +152,7 @@ export function OgFrame({ children, eyebrow, subtitle, title }: FrameProps) {
               opacity: 0.75,
             }}
           >
-            r8ro.app
+            {new URL(SITE_URL).host}
           </div>
         </div>
         <div
